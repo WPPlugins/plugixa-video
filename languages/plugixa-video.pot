@@ -1,0 +1,2742 @@
+# Copyright (C) 2026 Plugixa
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Plugixa Video 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plugixa-video\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T14:13:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: plugixa-video\n"
+
+#. Plugin Name of the plugin
+#: plugixa-video.php
+#: includes/Core/Admin/Admin.php:61
+#: includes/Core/Admin/Admin.php:62
+#: includes/Modules/Library/Services/Privacy.php:41
+#: includes/Modules/Library/Services/Privacy.php:52
+#: includes/Modules/Player/Elementor/VideoWidget.php:33
+#: includes/Modules/Player/Elementor/Widgets.php:29
+#: includes/Modules/Player/Services/Block.php:73
+msgid "Plugixa Video"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: plugixa-video.php
+msgid "https://www.plugixa.com/plugins/plugixa-video"
+msgstr ""
+
+#. Description of the plugin
+#: plugixa-video.php
+msgid "Turn WordPress into a video platform: a video library, one player for HLS, MP4, YouTube and Vimeo, open or members-only access, resume playback, and a React admin application."
+msgstr ""
+
+#. Author of the plugin
+#: plugixa-video.php
+msgid "Plugixa"
+msgstr ""
+
+#. Author URI of the plugin
+#: plugixa-video.php
+msgid "https://www.plugixa.com"
+msgstr ""
+
+#: includes/Core/Admin/Admin.php:74
+#: includes/Core/Admin/Admin.php:75
+#: includes/Core/Admin/Strings.php:101
+#: includes/Core/Admin/Strings.php:393
+#: includes/Core/Setup/SiteSetup.php:222
+#: includes/Modules/Library/Services/Privacy.php:128
+#: includes/Modules/Player/Services/SiteStyles.php:118
+#: includes/Modules/Player/Strings.php:139
+#: includes/Modules/Player/Strings.php:140
+#: includes/Modules/Videos/Module.php:61
+#: includes/Modules/Videos/PostType.php:95
+msgid "Videos"
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:39
+msgid "Plugixa Video finished updating its database."
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:50
+msgid "Plugixa Video could not finish updating its database."
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:51
+msgid "The parts listed below may not work until it does. It tries again by itself every hour."
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:61
+msgid "Try again"
+msgstr ""
+
+#: includes/Core/Admin/MigrationNotice.php:69
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:27
+#: includes/Modules/Player/Strings.php:135
+msgid "About"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:28
+#: includes/Core/Admin/Strings.php:252
+#: includes/Modules/Player/Strings.php:64
+msgid "Free"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:29
+msgid "Who may watch."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:30
+#: includes/Core/Admin/Strings.php:255
+#: includes/Modules/Player/Strings.php:79
+msgid "Members"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:31
+msgid "This site no longer offers this access mode, so only the people who can edit this video can watch it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:32
+#: includes/Modules/Player/Strings.php:26
+msgid "Restricted"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:33
+msgid "Account"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:34
+msgid "Actions"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:35
+msgid "Add link"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:36
+msgid "Add videos"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:37
+msgid "Allow comments"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:38
+msgid "Activate"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:39
+msgid "Active"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:40
+msgid "All apps"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:41
+msgid "Always on"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:42
+msgid "Audience"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:43
+#: includes/Core/Admin/Strings.php:230
+msgid "Configuration"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:44
+msgid "Content"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:45
+msgid "Tools"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:46
+msgid "Deactivate"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:47
+msgid "Inactive"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:48
+#: includes/Modules/AppManager/Strings.php:29
+msgid "App manager"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:49
+msgid "Core · always on"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:50
+msgid "Nothing here deletes anything. An app you switch off keeps its records and its settings, and finds them again when you switch it back on."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:51
+msgid "Switching an app off hides it everywhere, stops its endpoints answering and stops its background work — and keeps all of its data, so you can switch it back on and pick up where you left off."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:52
+msgid "Needs"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:53
+msgid "Nothing here yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:54
+msgid "Off because something it needs is off."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:55
+msgid "That could not be changed"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:56
+msgid "Video pages look"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:57
+msgid "Match my theme"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:58
+msgid "Always dark"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:59
+msgid "Always light"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:60
+msgid "Appearance"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:61
+#: includes/Modules/Player/Strings.php:30
+msgid "Apply"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:62
+msgid "Avatar"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:63
+msgid "Back"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:64
+msgid "Banner"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:65
+#: includes/Core/Admin/Strings.php:260
+#: includes/Core/Admin/Strings.php:340
+#: includes/Core/Admin/Strings.php:387
+#: includes/Modules/Library/Services/Privacy.php:191
+#: includes/Modules/Player/Elementor/VideoWidget.php:34
+#: includes/Modules/Player/Services/Templates.php:186
+#: includes/Modules/Player/Services/VideoBindings.php:31
+#: includes/Modules/Videos/PostType.php:96
+msgid "Video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:66
+msgid "Player colour"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:67
+#: includes/Modules/Player/Module.php:240
+msgid "Browse page"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:68
+#: includes/Modules/Catalog/Module.php:125
+msgid "Categories"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:69
+#: includes/Modules/Channels/Services/ChannelService.php:43
+#: includes/Modules/Library/Services/Privacy.php:102
+#: includes/Modules/Player/Services/Block.php:480
+#: includes/Modules/Videos/Filters.php:53
+msgid "Channel"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:70
+#: includes/Modules/Channels/Module.php:63
+#: includes/Modules/Channels/Services/ChannelService.php:42
+#: includes/Modules/Player/Strings.php:36
+msgid "Channels"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:71
+msgid "Add a video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:72
+#: includes/Core/Admin/Strings.php:249
+msgid "Use a YouTube or Vimeo link, or a video file from your media library."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:73
+#: includes/Core/Admin/Strings.php:370
+#: includes/Modules/Player/Strings.php:27
+msgid "Add your first video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:74
+msgid "Your video site is ready"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:75
+msgid "Hide this list"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:76
+msgid "Create the pages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:77
+msgid "The pages where visitors browse videos and members find their library."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:78
+msgid "Create your video pages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:79
+msgid "Open the video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:80
+msgid "Set its status to Published so visitors can watch it."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:81
+msgid "Publish a video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:82
+msgid "Show the getting-started list"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:83
+msgid "The list is back on the Videos page."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:84
+msgid "Get started"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:85
+msgid "Watch it"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:86
+msgid "Press play once to see what your visitors see."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:87
+msgid "Watch a video on your site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:88
+msgid "Choose image"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:89
+msgid "Choose a video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:90
+msgid "Clear search"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:91
+#: includes/Modules/Player/Strings.php:38
+msgid "Close"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:92
+#: includes/Modules/Player/Strings.php:53
+#: includes/Modules/Videos/Filters.php:51
+msgid "Access"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:93
+#: includes/Modules/Library/Services/Privacy.php:116
+msgid "Name"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:94
+msgid "Owner"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:95
+msgid "Shortcode"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:96
+#: includes/Modules/Videos/Filters.php:50
+msgid "Source"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:97
+#: includes/Modules/Channels/Module.php:128
+#: includes/Modules/Videos/Filters.php:43
+msgid "Status"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:98
+#: includes/Modules/Channels/Module.php:98
+msgid "Subscribers"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:99
+#: includes/Modules/Player/Strings.php:125
+msgid "Title"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:100
+#: includes/Modules/Player/Strings.php:57
+msgid "Type"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:102
+#: includes/Modules/Videos/Filters.php:79
+#: includes/Modules/Videos/Services/DashboardService.php:59
+msgid "Views"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:103
+msgid "My own colour"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:104
+msgid "Default"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:105
+msgid "Move this video to the trash?"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:106
+#: includes/Modules/Player/Strings.php:40
+msgid "Delete this playlist?"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:107
+msgid "Fix"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Core/Admin/Strings.php:109
+#, php-format
+msgid "Hard to read on %1$s: contrast %2$s, aim for 4.5."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:110
+msgid "Copy"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:111
+#: includes/Modules/Player/Strings.php:44
+msgid "Create"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:112
+msgid "Dark mode"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:113
+msgid "Nothing needs your attention."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:114
+msgid "Needs attention"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:115
+msgid "Of each video, by signed-in viewers"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:116
+msgid "Views by device"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:117
+msgid "Channel information"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:118
+msgid "Channel videos"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:119
+msgid "Channel views"
+msgstr ""
+
+#. translators: %s: how long ago, such as "3 hours ago".
+#: includes/Core/Admin/Strings.php:121
+#, php-format
+msgid "Edited %s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:122
+msgid "Your library is empty"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:123
+msgid "The dashboard could not be loaded."
+msgstr ""
+
+#. translators: %s: the first name of the signed-in user.
+#: includes/Core/Admin/Strings.php:125
+#, php-format
+msgid "Welcome back, %s."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:126
+msgid "in the last 30 days"
+msgstr ""
+
+#. translators: %s: a number, the total of the last 30 days.
+#: includes/Core/Admin/Strings.php:128
+#, php-format
+msgid "Last 30 days: %s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:129
+#: includes/Core/Admin/Strings.php:216
+#: includes/Core/Admin/Strings.php:232
+msgid "Library"
+msgstr ""
+
+#. translators: %s: a number of likes.
+#: includes/Core/Admin/Strings.php:131
+#, php-format
+msgid "%s likes"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:132
+msgid "The device of each view shows here once your videos are watched."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:133
+msgid "Views appear here once your published videos are watched."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:134
+msgid "Video performance"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:135
+msgid "See views, watch time and sales day by day with Plugixa Video Pro."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:136
+msgid "Recently edited"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:137
+msgid "Here is how your videos are doing."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:138
+msgid "Here is how your video site is doing."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:139
+msgid "See all"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:140
+msgid "Shortcuts"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:141
+msgid "Subscribers gained and lost"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:142
+msgid "Subscribers gained"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:143
+msgid "Subscribers lost"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:144
+#: includes/Modules/Player/Services/Templates.php:241
+#: includes/Modules/Player/Strings.php:124
+msgid "Most viewed"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:145
+msgid "Total"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:146
+msgid "Coming up"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:147
+msgid "views"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:148
+msgid "Your views"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:149
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:150
+msgid "Delete"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:151
+msgid "Erase videos, progress and access records when the plugin is deleted"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:152
+msgid "Off by default. Files in the media library are never deleted. Only a site administrator can change this."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:153
+msgid "Deleting the plugin will now permanently remove every video, channel, playlist, progress and access record and these settings — unless another copy of the plugin is still installed, because that copy uses the same data."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:154
+#: includes/Modules/Library/Services/Privacy.php:120
+msgid "Description"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:155
+msgid "To add chapters, put each on its own line with its start time, such as 00:00 Intro."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:156
+msgid "Layouts need a block theme. Your theme keeps its own layout, and these colours still apply."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:157
+msgid "Colours and shape"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:158
+msgid "You edited this template in the Site Editor, so your version is used instead of these layouts."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:159
+msgid "Back to the default look"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:160
+msgid "Computer"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:161
+msgid "Rearrange it yourself in the Site Editor"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:162
+msgid "Edit in Site Editor"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:163
+msgid "Video page layout"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:164
+msgid "Look"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:165
+msgid "Phone"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:166
+msgid "Preview"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:167
+msgid "Publish a video to see a preview here."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:168
+msgid "Page to preview"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:169
+msgid "Corner roundness"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:170
+msgid "Delete your edited template and go back to these layouts?"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:171
+#: includes/Core/Admin/Strings.php:330
+#: includes/Modules/Player/Strings.php:109
+msgid "Reset"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:172
+msgid "Desktop"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:173
+msgid "Mobile"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:174
+msgid "Tablet"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:175
+msgid "TV"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:176
+msgid "Discard"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:177
+#: includes/Modules/Videos/Filters.php:78
+msgid "Duration (seconds)"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:178
+msgid "Edit channel"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:179
+#: includes/Modules/Player/Strings.php:49
+msgid "Edit playlist"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:180
+msgid "Edit video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:181
+msgid "Embed it anywhere with"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:182
+msgid "Development"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:183
+msgid "Local"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:184
+msgid "This is not the live site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:185
+msgid "Staging"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:186
+#: includes/Core/Admin/Strings.php:270
+msgid "Featured"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:187
+msgid "Featured on the home page"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:188
+msgid "Fetch details"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:189
+msgid "Fetching…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:190
+msgid "— Any —"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:191
+msgid "Change comparison"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:192
+msgid "Comparison"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:193
+msgid "From"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:194
+msgid "between"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:195
+msgid "contains"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:196
+msgid "is empty"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:197
+msgid "is"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:198
+msgid "after / more than"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:199
+msgid "from / at least"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:200
+msgid "is any of"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:201
+msgid "before / less than"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:202
+msgid "until / at most"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:203
+msgid "is not"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:204
+msgid "is not empty"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:205
+msgid "To"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:206
+#: includes/Modules/Player/Strings.php:63
+msgid "Filters"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:207
+msgid "Add a field"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:208
+msgid "Clear all"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:209
+msgid "More fields"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:210
+msgid "No filters yet. Add a field below."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:211
+#: includes/Modules/Player/Strings.php:66
+msgid "Full screen"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:212
+#: includes/Modules/Player/Strings.php:52
+msgid "Exit full screen"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:213
+msgid "Label"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:214
+msgid "Width on the site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:215
+msgid "How wide the player and video pages render inside your theme. Each shortcode can override it with width=\"full|wide|content\"."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:217
+msgid "Library page"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:218
+msgid "Light mode"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:219
+msgid "Links"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:220
+msgid "literal"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:221
+msgid "Menu"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:222
+msgid "YouTube or Vimeo"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:223
+msgid "This is not a YouTube or Vimeo link."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:224
+msgid "YouTube or Vimeo link"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:225
+msgid "Link to a video file"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:226
+msgid "An MP4 file or an HLS stream (.m3u8). It plays as it is, without conversion."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:227
+msgid "Video file link"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:228
+msgid "Move down"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:229
+msgid "Move up"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:231
+msgid "Exit to WordPress"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:233
+msgid "Log out"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:234
+msgid "Profile"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:235
+msgid "New channel"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:236
+msgid "New playlist"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:237
+msgid "New video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:238
+#: includes/Modules/Library/Services/Privacy.php:89
+msgid "No"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:239
+msgid "— No channel —"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:240
+#: includes/Modules/Player/Strings.php:85
+msgid "No channels yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:241
+msgid "A channel gives a creator a page that members can subscribe to. You can publish videos without one."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:242
+msgid "Nothing matches these filters."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:243
+msgid "No playlists here yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:244
+msgid "A playlist puts videos in the order you choose."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:245
+msgid "No records yet."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:246
+msgid "Nothing matches your search."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:247
+msgid "Nothing matches your search and these filters."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:248
+msgid "No videos yet. Add your first one."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:250
+msgid "— None —"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:251
+#: includes/Core/Admin/Strings.php:380
+msgid "Draft"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:253
+#: includes/Core/Admin/Strings.php:381
+msgid "Scheduled"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:254
+msgid "HLS"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:256
+msgid "MP4"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:257
+#: includes/Core/Admin/Strings.php:382
+msgid "Pending review"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:258
+#: includes/Core/Admin/Strings.php:383
+#: includes/Core/Admin/Strings.php:396
+#: includes/Modules/Player/Strings.php:151
+msgid "Private"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:259
+#: includes/Core/Admin/Strings.php:384
+msgid "Published"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:261
+msgid "Vimeo"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:262
+msgid "YouTube"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Core/Admin/Strings.php:264
+#, php-format
+msgid "Nothing matches “%s”."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:265
+msgid "Go to"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:266
+msgid "Type two letters to search"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:267
+msgid "to move"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:268
+msgid "to open"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:269
+msgid "Search videos, channels and pages…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:271
+msgid "Mine"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:272
+msgid "All public"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:273
+#: includes/Modules/Library/Services/Privacy.php:112
+#: includes/Modules/Player/Strings.php:138
+#: includes/Modules/Playlists/Module.php:62
+#: includes/Modules/Playlists/Services/PlaylistService.php:54
+msgid "Playlists"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:274
+msgid "Poster"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:275
+msgid "See what Pro adds"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:276
+msgid "More apps come with Pro."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:277
+msgid "Uploading and converting, subtitles, analytics, movies and series, selling with Stripe and PayPal and more come with Pro."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:278
+msgid "Hide this card"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:279
+msgid "Get more from Plugixa Video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:280
+msgid "Compare plans"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:281
+msgid "Analytics"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:282
+msgid "Views, watch time and your most watched videos, counted without cookies."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:283
+msgid "Extra audio tracks"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:284
+msgid "Several languages for one video."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:285
+msgid "Subtitles and transcript"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:286
+msgid "Subtitle tracks in any language, and a searchable transcript under the video."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:287
+msgid "Cloud encoding and delivery"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:288
+msgid "Hand conversion to an outside video service instead of your own server."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:289
+msgid "Creators and moderation"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:290
+msgid "Let authors publish their own videos, with an optional review before they go live."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:291
+msgid "Custom fields"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:292
+msgid "Extra fields on videos, movies, channels and series, each filterable and searchable."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:293
+msgid "Import from YouTube and Vimeo"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:294
+msgid "Bring videos in, and keep channels and playlists in sync automatically."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:295
+msgid "Audience insights"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:296
+msgid "Where viewers leave each video, how often it buffers, revenue per day, and a CSV export."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:297
+msgid "Invoices and creator earnings"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:298
+msgid "Receipts, numbered invoices, an earnings ledger with CSV export, and revenue sharing with creators."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:299
+msgid "Player logo"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:300
+msgid "Your logo over the player, in the corner you choose, with an optional link."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:301
+msgid "New-video notifications"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:302
+msgid "A badge in the library, and daily or weekly email digests."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:303
+msgid "Higher quality"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:304
+msgid "Convert up to 1080p, or 4K on the Unlimited plan."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:305
+msgid "Related videos and Up next"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:306
+msgid "Related videos beside the player, your own picks first, and the next one plays by itself."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:307
+msgid "Sell your videos"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:308
+msgid "Pay-per-view, rentals and memberships with Stripe and PayPal, no WooCommerce needed."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:309
+msgid "Movies and series"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:310
+msgid "Movies, and series with seasons and episodes that play in order."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:311
+msgid "AI subtitles"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:312
+msgid "Generate and translate subtitles with your own AI provider key, then correct them in an editor."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:313
+msgid "Upload and convert"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:314
+msgid "Drag and drop large files, upload many at once, and convert them into adaptive streams that play smoothly on any connection."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:315
+msgid "Your brand and data"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:316
+msgid "Your library"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:317
+msgid "Quality and delivery"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:318
+msgid "Selling"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:319
+msgid "Languages and viewers"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:320
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:321
+msgid "Already bought Pro? Download it from your Plugixa account and install it. It takes over from this plugin and keeps all your data."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:322
+msgid "Everything in the free plugin keeps working. Pro adds the tools below for selling your videos, higher quality and reaching more viewers. Your videos, channels and settings stay as they are when you upgrade."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:323
+msgid "Plugixa Video Pro"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:324
+msgid "See Pro features"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:325
+msgid "See Pro plans"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:326
+msgid "This page does not exist."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:327
+#: includes/Modules/Videos/Filters.php:81
+msgid "Release date"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:328
+msgid "A future date with status Published schedules the release."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:329
+msgid "Remove"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:331
+msgid "Resume videos where signed-in viewers left off"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:332
+#: includes/Modules/Player/Strings.php:111
+#: includes/Modules/Player/Strings.php:112
+msgid "Save"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:333
+msgid "Saved."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:334
+msgid "Saving…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:335
+msgid "Scheduled: shown as \"Coming soon\" until this date."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:336
+msgid "Search"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:337
+msgid "Search videos, pages…"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:338
+msgid "Classification"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:339
+#: includes/Modules/Videos/Filters.php:49
+msgid "Content type"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:341
+#: includes/Modules/AppManager/Strings.php:31
+#: includes/Modules/Player/Strings.php:119
+msgid "Settings"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:342
+msgid "Colours and page layouts are on the Appearance screen."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:343
+msgid "Data"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:344
+msgid "General"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:345
+msgid "Pages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:346
+msgid "The pages holding [plvx_browse] and [plvx_library]. Emails and links point there."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:347
+msgid "Player"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:348
+msgid "How videos play and how wide they render inside your theme."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:349
+msgid "Settings saved."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:350
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:351
+msgid "Add them to my site menu"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:352
+msgid "Continue"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:353
+msgid "Create pages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:354
+msgid "Finish, I will add videos later"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:355
+msgid "The pages were added to your site menu."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:356
+msgid "Your theme lists new pages in its menu by itself."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:357
+msgid "Add these pages to your menu under Appearance when you are ready."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:358
+msgid "Not now"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:359
+msgid "already on your site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:360
+msgid "will be created"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:361
+msgid "Videos is where visitors browse and search. My library is where members find their favorites, playlists and history."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:362
+msgid "The pages visitors will see"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:363
+msgid "Run the setup wizard"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:364
+msgid "Skip setup"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:365
+msgid "Your pages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:366
+msgid "Your first video"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:367
+msgid "Set up your video site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:368
+msgid "Use a YouTube or Vimeo link"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:369
+msgid "Use these pages"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:371
+msgid "Use"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Core/Admin/Strings.php:373
+#, php-format
+msgid "Use %s"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:374
+msgid "This replaces the content of your video home page. The earlier version stays in its revisions. Continue?"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:375
+msgid "Make it my site's front page"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:376
+msgid "This is your site's front page."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:377
+msgid "View the home page"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:378
+msgid "Site styles"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:379
+msgid "A complete look: colours, video page layout and a home page you can edit like any other page."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:385
+#: includes/Core/Admin/Strings.php:398
+#: includes/Modules/Player/Strings.php:153
+#: includes/Modules/Videos/PostType.php:115
+msgid "Unlisted"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:386
+#: includes/Modules/Catalog/Module.php:145
+msgid "Tags"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:388
+msgid "Only people with the link can watch. It stays out of lists, search results and sitemaps, and goes live now, whatever the release date."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:389
+msgid "(untitled)"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:390
+msgid "Password"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:391
+msgid "Optional. Viewers must enter it to watch. A published video with a password is always unlisted."
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:392
+msgid "To help search engines find your videos, submit your video sitemap in Google Search Console:"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:394
+msgid "View"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:395
+msgid "View site"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:397
+#: includes/Modules/Player/Strings.php:152
+msgid "Public"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:399
+#: includes/Modules/Library/Services/Privacy.php:124
+#: includes/Modules/Player/Strings.php:154
+msgid "Visibility"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:400
+msgid "Theme's content width"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:401
+msgid "Full width of the theme container"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:402
+msgid "Theme's wide width"
+msgstr ""
+
+#: includes/Core/Admin/Strings.php:403
+#: includes/Modules/Library/Services/Privacy.php:89
+msgid "Yes"
+msgstr ""
+
+#: includes/Core/Files/PrivateUpload.php:49
+#: includes/Core/Files/PrivateUpload.php:101
+msgid "The file could not be saved where it belongs."
+msgstr ""
+
+#: includes/Core/Files/PrivateUpload.php:91
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/Core/Http/RestController.php:103
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: includes/Core/Http/RestController.php:109
+#: includes/Modules/Channels/Services/ChannelService.php:203
+#: includes/Modules/Playlists/Services/PlaylistService.php:278
+#: includes/Modules/Videos/Services/VideoService.php:439
+msgid "Not found."
+msgstr ""
+
+#: includes/Core/Http/SettingsController.php:67
+msgid "Only a site administrator can change what deleting the plugin does to your video library."
+msgstr ""
+
+#: includes/Modules/Access/Module.php:52
+msgid "Access rules"
+msgstr ""
+
+#: includes/Modules/Access/Module.php:53
+msgid "Open and members-only videos, and the rule that decides who may watch."
+msgstr ""
+
+#: includes/Modules/AppManager/Services/AppCatalogue.php:115
+msgid "There is no such app."
+msgstr ""
+
+#: includes/Modules/AppManager/Services/AppCatalogue.php:125
+msgid "This app is part of the core and cannot be switched off."
+msgstr ""
+
+#. translators: %s: comma-separated list of app names.
+#: includes/Modules/AppManager/Services/AppCatalogue.php:145
+#, php-format
+msgid "Switch these on first: %s"
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:30
+msgid "Turn features on and off. Anything switched off keeps its data."
+msgstr ""
+
+#: includes/Modules/AppManager/Strings.php:32
+msgid "Global configuration: pages, the player and each app's own options."
+msgstr ""
+
+#: includes/Modules/Catalog/Module.php:61
+msgid "Categories and tags"
+msgstr ""
+
+#: includes/Modules/Catalog/Module.php:62
+msgid "The categories and tags that organise the library and power its filters."
+msgstr ""
+
+#: includes/Modules/Catalog/Module.php:123
+msgid "Video categories"
+msgstr ""
+
+#: includes/Modules/Catalog/Module.php:124
+msgid "Video category"
+msgstr ""
+
+#: includes/Modules/Catalog/Module.php:143
+msgid "Video tags"
+msgstr ""
+
+#: includes/Modules/Catalog/Module.php:144
+msgid "Video tag"
+msgstr ""
+
+#: includes/Modules/Channels/Http/ChannelsController.php:158
+#: includes/Modules/Library/Http/LibraryController.php:118
+#: includes/Modules/Playlists/Http/PlaylistsController.php:143
+msgid "Sign in first."
+msgstr ""
+
+#: includes/Modules/Channels/Http/ChannelsController.php:238
+msgid "The channel could not be deleted."
+msgstr ""
+
+#. translators: %s: number of published items.
+#: includes/Modules/Channels/Module.php:57
+#, php-format
+msgid "%s channel"
+msgid_plural "%s channels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/Channels/Module.php:64
+msgid "Group videos by creator or brand. Signed-in viewers can subscribe."
+msgstr ""
+
+#: includes/Modules/Channels/Module.php:135
+msgid "Created"
+msgstr ""
+
+#: includes/Modules/Channels/Services/ChannelService.php:255
+msgid "A channel needs a name."
+msgstr ""
+
+#: includes/Modules/Channels/Services/ChannelService.php:259
+#: includes/Modules/Videos/Services/VideoService.php:543
+msgid "Unknown status."
+msgstr ""
+
+#: includes/Modules/Library/Module.php:57
+msgid "Viewer library"
+msgstr ""
+
+#: includes/Modules/Library/Module.php:58
+msgid "Likes, favourites and watch later for signed-in viewers."
+msgstr ""
+
+#: includes/Modules/Library/Module.php:101
+msgid "My library"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:75
+msgid "Favorite videos"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:75
+msgid "Saved on"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:79
+msgid "Liked videos"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:85
+msgid "Watch history"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:88
+msgid "Position (seconds)"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:89
+msgid "Completed"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:90
+msgid "Last watched"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:98
+msgid "Channel subscriptions"
+msgstr ""
+
+#: includes/Modules/Library/Services/Privacy.php:162
+msgid "Featured playlists were kept because they are part of the site's catalogue."
+msgstr ""
+
+#: includes/Modules/Playback/Http/PlaybackController.php:116
+msgid "Video not found."
+msgstr ""
+
+#: includes/Modules/Playback/Http/PlaybackController.php:146
+msgid "This video is protected by a password."
+msgstr ""
+
+#: includes/Modules/Playback/Http/PlaybackController.php:173
+#: includes/Modules/Player/Strings.php:77
+msgid "This video is not included in your access."
+msgstr ""
+
+#: includes/Modules/Playback/Http/PlaybackController.php:174
+#: includes/Modules/Player/Strings.php:78
+msgid "Sign in to watch this video."
+msgstr ""
+
+#: includes/Modules/Playback/Http/PlaybackController.php:194
+msgid "Sign in to save your progress."
+msgstr ""
+
+#: includes/Modules/Playback/Http/PlaybackController.php:205
+msgid "This video has no playable source."
+msgstr ""
+
+#: includes/Modules/Playback/Module.php:55
+msgid "Playback"
+msgstr ""
+
+#: includes/Modules/Playback/Module.php:56
+msgid "Protected video sources, and resuming where signed-in viewers left off."
+msgstr ""
+
+#: includes/Modules/Playback/Module.php:94
+msgid "Average watched"
+msgstr ""
+
+#: includes/Modules/Player/Elementor/VideoWidget.php:35
+msgid "Choose the video to show."
+msgstr ""
+
+#: includes/Modules/Player/Elementor/VideoWidget.php:50
+#: includes/Modules/Player/Strings.php:33
+msgid "Autoplay"
+msgstr ""
+
+#: includes/Modules/Player/Elementor/VideoWidget.php:53
+msgid "Browsers usually refuse autoplay until the viewer has interacted with your site."
+msgstr ""
+
+#: includes/Modules/Player/Elementor/ViewWidget.php:122
+msgid "Not in the list? Enter its ID"
+msgstr ""
+
+#: includes/Modules/Player/Elementor/ViewWidget.php:125
+msgid "The list shows the newest 500. An ID here wins over the list."
+msgstr ""
+
+#: includes/Modules/Player/Http/DesignController.php:101
+msgid "That style could not be applied."
+msgstr ""
+
+#: includes/Modules/Player/Http/DesignController.php:141
+msgid "This template has no saved changes."
+msgstr ""
+
+#: includes/Modules/Player/Module.php:71
+msgid "Player and site pages"
+msgstr ""
+
+#: includes/Modules/Player/Module.php:72
+msgid "The player, the shortcodes, the block and the browsing pages on your site."
+msgstr ""
+
+#: includes/Modules/Player/Module.php:222
+msgid "Video page"
+msgstr ""
+
+#: includes/Modules/Player/Module.php:231
+msgid "Home page"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:448
+msgid "Video browse page"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:449
+msgid "Search, filters and rows of videos by category."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:451
+msgid "Visitors will search and browse your videos here."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:458
+msgid "Member video library"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:459
+msgid "Continue watching, favorites, history and playlists of the signed-in member."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:461
+msgid "Members will find their favorites, playlists and history here."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:468
+msgid "Video channels"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:469
+msgid "A grid of all channels."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:471
+msgid "Visitors will see all your channels here."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:478
+msgid "Video channel"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:479
+msgid "One channel and its videos."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:481
+msgid "Choose the channel to show."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:488
+msgid "Video playlist"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:489
+msgid "One playlist, in its own order."
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:490
+#: includes/Modules/Playlists/Services/PlaylistService.php:55
+msgid "Playlist"
+msgstr ""
+
+#: includes/Modules/Player/Services/Block.php:491
+msgid "Choose the playlist to show."
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:87
+msgid "Follow my theme"
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:88
+msgid "Uses your theme's fonts and page colours."
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:95
+msgid "Cinema"
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:95
+msgid "Dark and immersive, for films and series."
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:96
+msgid "Studio"
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:96
+msgid "Clean and light, for tutorials and business video."
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:97
+#: includes/Modules/Player/Services/SiteStyles.php:43
+msgid "Spotlight"
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:97
+msgid "Charcoal with square edges, for shows and channels."
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:98
+#: includes/Modules/Player/Services/SiteStyles.php:59
+msgid "Creator"
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:98
+msgid "Near-black and violet, for creators and communities."
+msgstr ""
+
+#: includes/Modules/Player/Services/DesignTokens.php:186
+msgid "Video brand"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:35
+msgid "Marquee"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:36
+msgid "Black, with a poster hero, a Top 10 and rows of posters. For films and series."
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:44
+msgid "Charcoal, with a full banner and rows of wide videos. For shows and channels."
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:51
+msgid "Gallery"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:52
+msgid "Light and open, with a rounded feature and tidy grids. For courses, talks and brands."
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:60
+msgid "Near-black and violet, with a channel sidebar and category tiles. For creators and communities."
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:177
+msgid "Top 10"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:185
+msgid "New releases"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:193
+msgid "All videos"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:205
+msgid "All-time favourites"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:212
+msgid "Just added"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:230
+msgid "Popular videos"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:239
+msgid "Recently added"
+msgstr ""
+
+#: includes/Modules/Player/Services/SiteStyles.php:253
+#: includes/Modules/Player/Services/Templates.php:242
+#: includes/Modules/Player/Strings.php:70
+msgid "Latest"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:42
+msgid "Video: Video page"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:42
+msgid "A video page: the player, its details and comments."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:43
+msgid "Video: Channel page"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:43
+msgid "A channel page."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:44
+msgid "Video: Category"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:44
+msgid "The videos of one category."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:45
+msgid "Video: Tag"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:45
+msgid "The videos of one tag."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:47
+msgid "Video: Home page"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:47
+msgid "No page title and no space above the content, for a home page that opens with a video hero."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:49
+msgid "Video: Full-width page"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:49
+msgid "No page title, content across the full width — for pages showing Plugixa Video views."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:164
+msgid "Standard"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:165
+msgid "The player and details, with the next videos at the side."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:169
+msgid "Theatre"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:170
+msgid "The player across the whole page, everything else below."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:174
+msgid "Focus"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:175
+msgid "Only this video: no next videos and nothing starts on its own."
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:202
+msgid "Latest videos"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:203
+msgid "Most viewed videos"
+msgstr ""
+
+#. translators: %s: style name
+#: includes/Modules/Player/Services/Templates.php:226
+#, php-format
+msgid "Video home: %s"
+msgstr ""
+
+#: includes/Modules/Player/Services/Templates.php:237
+msgid "Video home page"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:28
+msgid "Added to favorites"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:29
+msgid "Any"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:31
+msgid "Audio"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:32
+msgid "Auto"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:34
+msgid "Cancel"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:35
+msgid "This channel is not available."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:37
+msgid "Chapters"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:39
+msgid "Coming soon"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:41
+msgid "Continue watching"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Modules/Player/Strings.php:43
+#, php-format
+msgid "Could not copy the link: %s"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:45
+msgid "Delete playlist"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:46
+msgid "Over 20 minutes"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:47
+msgid "4–20 minutes"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:48
+msgid "Under 4 minutes"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:50
+msgid "This video could not be played."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:51
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:54
+#: includes/Modules/Videos/Filters.php:63
+msgid "Category"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:55
+msgid "Duration"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:56
+msgid "Sort by"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:58
+msgid "Favorite"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:59
+msgid "Favorites"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:60
+msgid "Save videos with the heart button to find them here."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:61
+msgid "Featured videos"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:62
+msgid "Subscribe to channels to see their new videos here."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:65
+msgid "New from your subscriptions"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:67
+msgid "Genres"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:68
+msgid "History"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:69
+msgid "Videos you watch will appear here."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:71
+msgid "Videos you watch, save and subscribe to will appear here."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:72
+msgid "Sign in to see your library."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:73
+msgid "Like"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:74
+msgid "Link copied"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:75
+msgid "Load more"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:76
+msgid "Loading…"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:80
+msgid "This video is for members."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:81
+msgid "Mute"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:82
+msgid "New playlist name"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:83
+msgid "Next"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:84
+msgid "No videos yet."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:86
+msgid "No description."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:87
+msgid "No playlists yet."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:88
+msgid "No videos match your search."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:89
+msgid "No videos have been published yet."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:90
+msgid "Normal"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:91
+msgid "Order saved"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:92
+msgid "Pause"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:93
+msgid "Picture-in-picture"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:94
+msgid "Play"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:95
+msgid "Play all"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:96
+msgid "Play now"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:97
+msgid "Playlist created"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:98
+msgid "Playlist deleted."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:99
+msgid "This playlist is empty."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:100
+msgid "This playlist is private or no longer exists."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:101
+msgid "Playlist name"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:102
+msgid "Popular"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:103
+msgid "Previous"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:104
+msgid "Quality"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:105
+msgid "Remove from playlist"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:106
+msgid "Removed from favorites"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Modules/Player/Strings.php:108
+#, php-format
+msgid "Removed from %s"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:110
+msgid "Resumed where you left off"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:113
+msgid "Save to playlist"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:114
+msgid "Saved"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Modules/Player/Strings.php:116
+#, php-format
+msgid "Saved to %s"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:117
+msgid "Search videos"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:118
+msgid "Seek"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:120
+msgid "Share"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:121
+msgid "Shuffle"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:122
+msgid "Sign in"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:123
+msgid "Newest"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:126
+msgid "Speed"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:127
+msgid "Subscribe"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:128
+#: includes/Modules/Player/Strings.php:129
+msgid "Subscribed"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:130
+msgid "1 subscriber"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Modules/Player/Strings.php:132
+#, php-format
+msgid "%d subscribers"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:133
+msgid "Subscriptions"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:134
+msgid "You have not subscribed to any channel yet."
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:136
+msgid "Subscriptions feed"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:137
+msgid "Home"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:141
+msgid "Unmute"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:142
+msgid "Unsubscribed"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:143
+msgid "Up next"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:144
+msgid "Up next in"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:145
+msgid "1 video"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Modules/Player/Strings.php:147
+#, php-format
+msgid "%d videos"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:148
+msgid "1 view"
+msgstr ""
+
+#. translators: placeholders are filled in by the script, in sprintf order.
+#: includes/Modules/Player/Strings.php:150
+#, php-format
+msgid "%s views"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:155
+msgid "Volume"
+msgstr ""
+
+#: includes/Modules/Player/Strings.php:156
+msgid "Watch now"
+msgstr ""
+
+#: includes/Modules/Playlists/Http/PlaylistsController.php:226
+msgid "This playlist is full."
+msgstr ""
+
+#. translators: %s: number of published items.
+#: includes/Modules/Playlists/Module.php:56
+#, php-format
+msgid "%s playlist"
+msgid_plural "%s playlists"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/Playlists/Module.php:63
+msgid "Hand-picked lists of videos that play one after another."
+msgstr ""
+
+#: includes/Modules/Playlists/Services/PlaylistService.php:253
+msgid "You have reached the maximum number of playlists."
+msgstr ""
+
+#: includes/Modules/Playlists/Services/PlaylistService.php:322
+msgid "A playlist needs a name."
+msgstr ""
+
+#: includes/Modules/Playlists/Services/PlaylistService.php:326
+msgid "Unknown visibility."
+msgstr ""
+
+#: includes/Modules/Videos/Filters.php:71
+msgid "Tag"
+msgstr ""
+
+#: includes/Modules/Videos/Filters.php:87
+msgid "Last modified"
+msgstr ""
+
+#: includes/Modules/Videos/Http/VideosController.php:321
+msgid "The video could not be deleted."
+msgstr ""
+
+#. translators: %s: number of published items.
+#: includes/Modules/Videos/Module.php:55
+#, php-format
+msgid "%s published video"
+msgid_plural "%s published videos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Modules/Videos/Module.php:62
+msgid "The video library: add or link videos, set who may watch them and publish them."
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:54
+msgid "Published videos"
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:64
+msgid "Likes"
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:69
+msgid "Comments"
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:74
+msgid "Shares"
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:119
+msgid "Waiting for review"
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:125
+msgid "Drafts"
+msgstr ""
+
+#: includes/Modules/Videos/Services/DashboardService.php:131
+msgid "Published without a poster"
+msgstr ""
+
+#: includes/Modules/Videos/Services/RemoteDetails.php:34
+msgid "This is not a YouTube or Vimeo video link."
+msgstr ""
+
+#: includes/Modules/Videos/Services/RemoteDetails.php:57
+msgid "No details were found for this video. It may be private or removed."
+msgstr ""
+
+#: includes/Modules/Videos/Services/RemotePoster.php:32
+msgid "This image address is not a YouTube or Vimeo thumbnail."
+msgstr ""
+
+#: includes/Modules/Videos/Services/RemotePoster.php:47
+msgid "The thumbnail could not be downloaded."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:530
+msgid "A title is required."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:534
+msgid "Unknown video source."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:539
+msgid "Unknown access mode."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:548
+msgid "Unknown content type."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:553
+msgid "Add a video file or a link before publishing."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:558
+msgid "Unknown channel."
+msgstr ""
+
+#: includes/Modules/Videos/Services/VideoService.php:564
+msgid "You cannot add videos to this channel."
+msgstr ""
+
+#. translators: %s: the plugin file that was not loaded, e.g. "plugixa-video/plugixa-video.php".
+#: plugixa-video.php:47
+#, php-format
+msgid "Two copies of Plugixa Video are active. Only one can run, so %s was not loaded. Deactivate the copy you no longer need — your videos are shared and stay as they are."
+msgstr ""
+
+#: plugixa-video.php:78
+msgid "Plugixa Video: dependencies are missing. Run \"composer install\" in the plugin directory."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/channel-rail/block.json
+msgctxt "block title"
+msgid "Channel list"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/channel-rail/block.json
+msgctxt "block description"
+msgid "A compact list of your channels, made for a sidebar."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/channel-rail/block.json
+#: includes/Modules/Player/Blocks/up-next/block.json
+#: includes/Modules/Player/Blocks/video-details/block.json
+#: includes/Modules/Player/Blocks/video-genres/block.json
+#: includes/Modules/Player/Blocks/video-grid/block.json
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/channel-rail/block.json
+#: includes/Modules/Player/Blocks/video-details/block.json
+msgctxt "block keyword"
+msgid "channel"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/channel-rail/block.json
+msgctxt "block keyword"
+msgid "sidebar"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/channel-rail/block.json
+msgctxt "block keyword"
+msgid "creators"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/up-next/block.json
+msgctxt "block title"
+msgid "Up next"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/up-next/block.json
+msgctxt "block description"
+msgid "What plays next: the playlist the viewer is watching. Starts the next video when the current one ends."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/up-next/block.json
+msgctxt "block keyword"
+msgid "playlist"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/up-next/block.json
+msgctxt "block keyword"
+msgid "autoplay"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/up-next/block.json
+msgctxt "block keyword"
+msgid "next"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-details/block.json
+msgctxt "block title"
+msgid "Video details"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-details/block.json
+msgctxt "block description"
+msgid "The current video's title, channel, like and share buttons, and description."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-details/block.json
+msgctxt "block keyword"
+msgid "title"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-details/block.json
+msgctxt "block keyword"
+msgid "share"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-genres/block.json
+msgctxt "block title"
+msgid "Video genres"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-genres/block.json
+msgctxt "block description"
+msgid "A row of tiles, one per video category, each showing its newest video."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-genres/block.json
+msgctxt "block keyword"
+msgid "genre"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-genres/block.json
+#: includes/Modules/Player/Blocks/video-grid/block.json
+msgctxt "block keyword"
+msgid "category"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-grid/block.json
+msgctxt "block title"
+msgid "Video grid"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-grid/block.json
+msgctxt "block description"
+msgid "A grid of videos: latest, most viewed, from a category, a tag or a channel, or from the archive being viewed."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-grid/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-grid/block.json
+msgctxt "block keyword"
+msgid "latest"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-grid/block.json
+msgctxt "block keyword"
+msgid "popular"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block title"
+msgid "Video hero"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block description"
+msgid "A full-width slideshow of your videos with a large poster, title and Watch button."
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr ""
+
+#: includes/Modules/Player/Blocks/video-hero/block.json
+msgctxt "block keyword"
+msgid "featured"
+msgstr ""

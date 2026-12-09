@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-video/channel-rail",
+	"title": "Channel list",
+	"category": "media",
+	"icon": "groups",
+	"description": "A compact list of your channels, made for a sidebar.",
+	"keywords": [ "video", "channel", "sidebar", "creators" ],
+	"textdomain": "plugixa-video",
+	"attributes": {
+		"heading": { "type": "string", "default": "" },
+		"count": { "type": "number", "default": 12 }
+	},
+	"supports": {
+		"html": false,
+		"color": { "text": true, "background": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "plugixa-video-composable-blocks"
+}

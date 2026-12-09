@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-video/video-genres",
+	"title": "Video genres",
+	"category": "media",
+	"icon": "category",
+	"description": "A row of tiles, one per video category, each showing its newest video.",
+	"keywords": [ "video", "genre", "category" ],
+	"textdomain": "plugixa-video",
+	"attributes": {
+		"heading": { "type": "string", "default": "" },
+		"count": { "type": "number", "default": 8 },
+		"shape": { "type": "string", "enum": [ "landscape", "poster" ], "default": "landscape" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "text": true, "background": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "plugixa-video-composable-blocks"
+}

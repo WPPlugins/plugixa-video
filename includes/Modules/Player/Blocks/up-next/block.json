@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-video/up-next",
+	"title": "Up next",
+	"category": "media",
+	"icon": "playlist-video",
+	"description": "What plays next: the playlist the viewer is watching. Starts the next video when the current one ends.",
+	"keywords": [ "video", "playlist", "autoplay", "next" ],
+	"textdomain": "plugixa-video",
+	"usesContext": [ "postId" ],
+	"attributes": {
+		"layout": { "type": "string", "enum": [ "list", "grid" ], "default": "list" },
+		"count": { "type": "number", "default": 12 },
+		"autoplay": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "text": true, "background": true, "link": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"__experimentalBorder": { "color": true, "radius": true, "style": true, "width": true },
+		"shadow": true
+	},
+	"editorScript": "plugixa-video-composable-blocks"
+}

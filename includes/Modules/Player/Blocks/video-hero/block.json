@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-video/video-hero",
+	"title": "Video hero",
+	"category": "media",
+	"icon": "cover-image",
+	"description": "A full-width slideshow of your videos with a large poster, title and Watch button.",
+	"keywords": [ "video", "hero", "banner", "slider", "featured" ],
+	"textdomain": "plugixa-video",
+	"attributes": {
+		"align": { "type": "string", "default": "full" },
+		"orderby": { "type": "string", "enum": [ "date", "views", "title" ], "default": "date" },
+		"category": { "type": "number", "default": 0 },
+		"count": { "type": "number", "default": 5 },
+		"layout": { "type": "string", "enum": [ "thumbs", "arrows", "feature" ], "default": "thumbs" },
+		"seconds": { "type": "number", "default": 7 }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "plugixa-video-composable-blocks"
+}

@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-video/video-grid",
+	"title": "Video grid",
+	"category": "media",
+	"icon": "grid-view",
+	"description": "A grid of videos: latest, most viewed, from a category, a tag or a channel, or from the archive being viewed.",
+	"keywords": [ "video", "grid", "latest", "popular", "category" ],
+	"textdomain": "plugixa-video",
+	"attributes": {
+		"source": { "type": "string", "enum": [ "all", "current", "continue" ], "default": "all" },
+		"orderby": { "type": "string", "enum": [ "date", "views", "title" ], "default": "date" },
+		"category": { "type": "number", "default": 0 },
+		"tag": { "type": "number", "default": 0 },
+		"channel": { "type": "number", "default": 0 },
+		"count": { "type": "number", "default": 12 },
+		"columns": { "type": "number", "default": 0 },
+		"pager": { "type": "boolean", "default": true },
+		"compact": { "type": "boolean", "default": false },
+		"layout": { "type": "string", "enum": [ "grid", "row" ], "default": "grid" },
+		"shape": { "type": "string", "enum": [ "landscape", "poster" ], "default": "landscape" },
+		"ranked": { "type": "boolean", "default": false },
+		"heading": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "text": true, "background": true, "link": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"__experimentalBorder": { "color": true, "radius": true, "style": true, "width": true },
+		"shadow": true
+	},
+	"editorScript": "plugixa-video-composable-blocks"
+}

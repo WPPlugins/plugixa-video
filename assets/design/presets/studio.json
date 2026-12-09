@@ -1,0 +1,17 @@
+{
+	"appearance": "light",
+	"tokens": {
+		"brand": "#2563eb",
+		"light-page": "#ffffff",
+		"light-text": "#111827",
+		"light-surface": "rgb(17 24 39 / 0.05)",
+		"light-surface-strong": "rgb(17 24 39 / 0.1)",
+		"light-line": "rgb(17 24 39 / 0.12)",
+		"light-muted": "#4b5563",
+		"light-panel": "#ffffff",
+		"light-panel-text": "#111827",
+		"radius": "14",
+		"radius-sm": "8",
+		"font": "system"
+	}
+}

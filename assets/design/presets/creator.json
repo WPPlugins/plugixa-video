@@ -1,0 +1,17 @@
+{
+	"appearance": "dark",
+	"tokens": {
+		"brand": "#8b5cf6",
+		"dark-page": "#0e0e10",
+		"dark-text": "#efeff1",
+		"dark-surface": "rgb(255 255 255 / 0.08)",
+		"dark-surface-strong": "rgb(255 255 255 / 0.16)",
+		"dark-line": "rgb(255 255 255 / 0.12)",
+		"dark-muted": "#adadb8",
+		"dark-panel": "#1a1a1f",
+		"dark-panel-text": "#efeff1",
+		"player-bg": "#000000",
+		"radius": "6",
+		"radius-sm": "4"
+	}
+}

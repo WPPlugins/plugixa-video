@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plugixa-video/video-details",
+	"title": "Video details",
+	"category": "media",
+	"icon": "text-page",
+	"description": "The current video's title, channel, like and share buttons, and description.",
+	"keywords": [ "video", "title", "channel", "share" ],
+	"textdomain": "plugixa-video",
+	"usesContext": [ "postId" ],
+	"attributes": {
+		"showTitle": { "type": "boolean", "default": true },
+		"showChannel": { "type": "boolean", "default": true },
+		"showActions": { "type": "boolean", "default": true },
+		"showDescription": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": { "text": true, "background": true, "link": true },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"__experimentalBorder": { "color": true, "radius": true, "style": true, "width": true },
+		"shadow": true
+	},
+	"editorScript": "plugixa-video-composable-blocks"
+}

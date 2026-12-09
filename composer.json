@@ -1,0 +1,23 @@
+{
+    "name": "plugixa/plugixa-video",
+    "description": "Video platform for WordPress: library, HLS player, channels, series and member access.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.2",
+        "freemius/wordpress-sdk": "^2.13",
+        "psr/container": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PlugixaVideo\\": "includes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2"
+        }
+    }
+}

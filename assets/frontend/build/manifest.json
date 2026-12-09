@@ -1,0 +1,125 @@
+{
+  "node_modules/hls.js/dist/hls.mjs": {
+    "file": "js/hls-BRE18g-9.js",
+    "name": "hls",
+    "src": "node_modules/hls.js/dist/hls.mjs",
+    "isDynamicEntry": true
+  },
+  "src/player.js": {
+    "file": "js/player-Cr--rXHn.js",
+    "name": "player",
+    "src": "src/player.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/hls.js/dist/hls.mjs",
+      "src/views/browse.js",
+      "src/views/channels.js",
+      "src/views/channel.js",
+      "src/views/playlist.js",
+      "src/views/library.js",
+      "src/views/watch.js",
+      "src/views/grid.js",
+      "src/views/hero.js",
+      "src/views/genres.js",
+      "src/views/channel-rail.js"
+    ],
+    "css": [
+      "css/player-CUjbe753.css"
+    ]
+  },
+  "src/views/browse.js": {
+    "file": "js/browse-BEftaAPG.js",
+    "name": "browse",
+    "src": "src/views/browse.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js"
+    ]
+  },
+  "src/views/channel-rail.js": {
+    "file": "js/channel-rail-D5ZSgzSV.js",
+    "name": "channel-rail",
+    "src": "src/views/channel-rail.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js",
+      "src/views/channel.js"
+    ]
+  },
+  "src/views/channel.js": {
+    "file": "js/channel-8d6KWVpQ.js",
+    "name": "channel",
+    "src": "src/views/channel.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js"
+    ]
+  },
+  "src/views/channels.js": {
+    "file": "js/channels-CIY4vW_2.js",
+    "name": "channels",
+    "src": "src/views/channels.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js",
+      "src/views/channel.js"
+    ]
+  },
+  "src/views/genres.js": {
+    "file": "js/genres-4Ao6_xtX.js",
+    "name": "genres",
+    "src": "src/views/genres.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js"
+    ]
+  },
+  "src/views/grid.js": {
+    "file": "js/grid-B84RKp2P.js",
+    "name": "grid",
+    "src": "src/views/grid.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js"
+    ]
+  },
+  "src/views/hero.js": {
+    "file": "js/hero-CxMldNcm.js",
+    "name": "hero",
+    "src": "src/views/hero.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js"
+    ]
+  },
+  "src/views/library.js": {
+    "file": "js/library-Bd1e6Y1O.js",
+    "name": "library",
+    "src": "src/views/library.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js",
+      "src/views/channel.js"
+    ]
+  },
+  "src/views/playlist.js": {
+    "file": "js/playlist-Bk0FndOA.js",
+    "name": "playlist",
+    "src": "src/views/playlist.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js"
+    ]
+  },
+  "src/views/watch.js": {
+    "file": "js/watch-BGK3tK7v.js",
+    "name": "watch",
+    "src": "src/views/watch.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/player.js",
+      "src/views/channel.js",
+      "src/views/playlist.js"
+    ]
+  }
+}
